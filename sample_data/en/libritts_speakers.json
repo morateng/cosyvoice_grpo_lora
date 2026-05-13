@@ -1,0 +1,16 @@
+{
+  "male": {
+    "speaker_id": 6209,
+    "num_utterances": 458,
+    "prompt_wav": "asset/english_prompt_male.wav",
+    "prompt_text": "Besides, to the partition were attached some boards on brackets and some hooks, from which hung a variety of things.",
+    "prompt_duration_sec": 7.0
+  },
+  "female": {
+    "speaker_id": 1088,
+    "num_utterances": 361,
+    "prompt_wav": "asset/english_prompt_female.wav",
+    "prompt_text": "This interested him mightily and he replaced the cheque book with the tightened lips and the fixed gaze of a man who was thinking rapidly.",
+    "prompt_duration_sec": 6.92
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "speaker_id": 3436,
+    "gender": "M",
+    "num_utterances": 97,
+    "prompt_wav": "asset/en_prompts/3436.wav",
+    "prompt_text": "Now this damsel came up to Perceval and told him, smiling, that if he lived he would be one of the bravest and best of knights.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 6181,
+    "gender": "M",
+    "num_utterances": 106,
+    "prompt_wav": "asset/en_prompts/6181.wav",
+    "prompt_text": "Corner stone of all which is, stumbling block of all which ought to be,--such is property.",
+    "prompt_duration_sec": 6.72
+  },
+  {
+    "speaker_id": 1867,
+    "gender": "M",
+    "num_utterances": 232,
+    "prompt_wav": "asset/en_prompts/1867.wav",
+    "prompt_text": "I imagine that name fits you. Now tell me the story of why you came to this house; of course it wasn't to see a girl!\"",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 2136,
+    "gender": "M",
+    "num_utterances": 168,
+    "prompt_wav": "asset/en_prompts/2136.wav",
+    "prompt_text": "Of these Swedenborgians, indeed, I know no more than I might learn from good mrs Rusk's very inaccurate talk.",
+    "prompt_duration_sec": 6.84
+  },
+  {
+    "speaker_id": 233,
+    "gender": "M",
+    "num_utterances": 86,
+    "prompt_wav": "asset/en_prompts/233.wav",
+    "prompt_text": "Yet this well meaning little sonneteer sincerely felt that his verses were issued in the cause of humanity.",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 730,
+    "gender": "F",
+    "num_utterances": 80,
+    "prompt_wav": "asset/en_prompts/730.wav",
+    "prompt_text": "The vegetables in the gardens, the milk and cheese that I saw placed at the windows of some of the cottages, allured my appetite.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 1183,
+    "gender": "F",
+    "num_utterances": 193,
+    "prompt_wav": "asset/en_prompts/1183.wav",
+    "prompt_text": "If two persons, while walking, divide so as to pass an obstruction one on one side and one on the other, they will quarrel.",
+    "prompt_duration_sec": 6.52
+  },
+  {
+    "speaker_id": 6147,
+    "gender": "F",
+    "num_utterances": 357,
+    "prompt_wav": "asset/en_prompts/6147.wav",
+    "prompt_text": "Parliament having voted a patriotic loan of thirty four million francs of annuities, there had been a crush at the Exchequer to subscribe it.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 1363,
+    "gender": "F",
+    "num_utterances": 78,
+    "prompt_wav": "asset/en_prompts/1363.wav",
+    "prompt_text": "He supposed he was in bed in the hotel at the place in the valley-but he could not recall that white edge.",
+    "prompt_duration_sec": 6.88
+  },
+  {
+    "speaker_id": 7794,
+    "gender": "F",
+    "num_utterances": 118,
+    "prompt_wav": "asset/en_prompts/7794.wav",
+    "prompt_text": "Yet I would not get this money by violent or unlawful means; I only think of what might be if I had it.",
+    "prompt_duration_sec": 6.92
+  }
+]

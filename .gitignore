@@ -1,0 +1,74 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Visual Studio Code files
+.vscode
+.vs
+
+# PyCharm files
+.idea
+
+# Eclipse Project settings
+*.*project
+.settings
+
+# Sublime Text settings
+*.sublime-workspace
+*.sublime-project
+
+# Editor temporaries
+*.swn
+*.swo
+*.swp
+*.swm
+*~
+
+# IPython notebook checkpoints
+.ipynb_checkpoints
+
+# macOS dir files
+.DS_Store
+
+exp
+data
+raw_wav
+tensorboard
+**/*build*
+
+# Clangd files
+.cache
+compile_commands.json
+
+# train/inference files
+*.wav
+*.m4a
+*.aac
+*.pt
+*.pth
+*.safetensors
+pretrained_models/*
+*_pb2_grpc.py
+*_pb2.py
+*.tar
+*.tar.gz
+
+# Style-LoRA 작업용 — venv/cache/logs
+.venv/
+huggingface_cache/
+wandb/
+Qwen3-ASR-*/
+logs/
+
+# 학습된 LoRA 체크포인트 — git X (재학습 또는 scp/LFS)
+checkpoints/
+
+# 추론 산출물
+inference_outputs/
+
+# 외부 평가 데이터·체크포인트 (setup_new_server.sh가 재clone+다운로드)
+third_party/seed-tts-eval/
+
+# 기타
+*.docx

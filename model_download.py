@@ -1,0 +1,2 @@
+from huggingface_hub import snapshot_download                                                                                                                                                                                                                                                                                            
+snapshot_download('FunAudioLLM/CosyVoice2-0.5B', local_dir='pretrained_models/CosyVoice2-0.5B')

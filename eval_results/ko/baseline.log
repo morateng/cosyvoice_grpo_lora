@@ -1,0 +1,61 @@
+warning: The `extra-build-dependencies` option is experimental and may change without warning. Pass `--preview-features extra-build-dependencies` to disable this warning.
+[2026-04-03 13:05:42,266] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+2026-04-03 13:05:45,315 INFO CosyVoice2 모델 로딩...
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+/home/khshim/jhkang/CosyVoice/.venv/lib/python3.11/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+/home/khshim/jhkang/CosyVoice/.venv/lib/python3.11/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+2026-04-03 13:05:47,716 INFO input frame rate=25
+/home/khshim/jhkang/CosyVoice/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+[0;93m2026-04-03 13:05:50.235472839 [W:onnxruntime:, transformer_memcpy.cc:111 ApplyImpl] 8 Memcpy nodes are added to the graph main_graph for CUDAExecutionProvider. It might have negative impact on performance (including unable to run CUDA graph). Set session_options.log_severity_level=1 to see the detail logs before this message.[m
+[0;93m2026-04-03 13:05:50.239292148 [W:onnxruntime:, session_state.cc:1327 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.[m
+[0;93m2026-04-03 13:05:50.239313078 [W:onnxruntime:, session_state.cc:1329 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.[m
+2026-04-03 13:05:50,520 DEBUG Starting new HTTPS connection (1): www.modelscope.cn:443
+2026-04-03 13:05:52,127 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/revisions HTTP/1.1" 200 222
+2026-04-03 13:05:52,790 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/repo/files?Revision=master&Recursive=True HTTP/1.1" 200 None
+2026-04-03 13:05:53,001 DEBUG Starting new HTTPS connection (1): www.modelscope.cn:443
+2026-04-03 13:05:54,548 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/revisions HTTP/1.1" 200 222
+2026-04-03 13:05:55,040 DEBUG https://www.modelscope.cn:443 "GET /api/v1/models/pengzhendong/wetext/repo/files?Revision=master&Recursive=True HTTP/1.1" 200 None
+2026-04-03 13:05:55,274 INFO use wetext frontend
+2026-04-03 13:05:59,313 INFO Whisper 로딩: large-v3
+2026-04-03 13:06:22,180 INFO 테스트 데이터: 200개 문장
+/home/khshim/jhkang/CosyVoice/grpo_train.py:242: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(cosyvoice_model.fp16):
+2026-04-03 13:07:12,755 INFO [10/200] running corpus CER=0.0223 (success=10, fail=0)
+2026-04-03 13:08:11,904 INFO [20/200] running corpus CER=0.0271 (success=20, fail=0)
+2026-04-03 13:09:25,121 INFO [30/200] running corpus CER=0.0311 (success=30, fail=0)
+2026-04-03 13:10:18,819 INFO [40/200] running corpus CER=0.0269 (success=40, fail=0)
+2026-04-03 13:11:22,859 INFO [50/200] running corpus CER=0.0389 (success=50, fail=0)
+2026-04-03 13:12:49,017 INFO [60/200] running corpus CER=0.0480 (success=60, fail=0)
+2026-04-03 13:13:48,495 INFO [70/200] running corpus CER=0.0555 (success=70, fail=0)
+2026-04-03 13:14:52,072 INFO [80/200] running corpus CER=0.0654 (success=80, fail=0)
+2026-04-03 13:15:47,836 INFO [90/200] running corpus CER=0.0706 (success=90, fail=0)
+2026-04-03 13:16:51,787 INFO [100/200] running corpus CER=0.0748 (success=100, fail=0)
+2026-04-03 13:17:58,138 INFO [110/200] running corpus CER=0.0773 (success=110, fail=0)
+2026-04-03 13:18:56,499 INFO [120/200] running corpus CER=0.0780 (success=120, fail=0)
+2026-04-03 13:19:49,424 INFO [130/200] running corpus CER=0.0752 (success=130, fail=0)
+2026-04-03 13:20:43,411 INFO [140/200] running corpus CER=0.0758 (success=140, fail=0)
+2026-04-03 13:21:49,479 INFO [150/200] running corpus CER=0.0742 (success=150, fail=0)
+2026-04-03 13:22:35,854 INFO [160/200] running corpus CER=0.0723 (success=160, fail=0)
+2026-04-03 13:23:41,432 INFO [170/200] running corpus CER=0.0727 (success=170, fail=0)
+2026-04-03 13:24:25,436 INFO [180/200] running corpus CER=0.0744 (success=180, fail=0)
+2026-04-03 13:25:12,021 INFO [190/200] running corpus CER=0.0765 (success=190, fail=0)
+2026-04-03 13:25:55,951 INFO [200/200] running corpus CER=0.0795 (success=200, fail=0)
+2026-04-03 13:25:55,961 INFO ============================================================
+2026-04-03 13:25:55,961 INFO 평가 완료
+2026-04-03 13:25:55,961 INFO   총 문장: 200
+2026-04-03 13:25:55,961 INFO   성공: 200, 실패: 0
+2026-04-03 13:25:55,961 INFO   Corpus CER: 0.0795
+2026-04-03 13:25:55,961 INFO ============================================================
+2026-04-03 13:25:55,963 INFO 결과 저장: eval_results/baseline.json
+Downloading Model to directory: /home/khshim/.cache/modelscope/hub/pengzhendong/wetext
+Downloading Model to directory: /home/khshim/.cache/modelscope/hub/pengzhendong/wetext
+2026-04-03 13:25:56,008 DEBUG Attempting to acquire lock 134009526012688 on /home/khshim/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-04-03 13:25:56,008 DEBUG Lock 134009526012688 acquired on /home/khshim/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-04-03 13:25:56,008 DEBUG Attempting to release lock 134009526012688 on /home/khshim/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-04-03 13:25:56,008 DEBUG Lock 134009526012688 released on /home/khshim/.triton/autotune/Fp16Matmul_2d_kernel.pickle.lock
+2026-04-03 13:25:56,011 DEBUG Attempting to acquire lock 134009547273744 on /home/khshim/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock
+2026-04-03 13:25:56,011 DEBUG Lock 134009547273744 acquired on /home/khshim/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock
+2026-04-03 13:25:56,011 DEBUG Attempting to release lock 134009547273744 on /home/khshim/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock
+2026-04-03 13:25:56,012 DEBUG Lock 134009547273744 released on /home/khshim/.triton/autotune/Fp16Matmul_4d_kernel.pickle.lock

@@ -1,0 +1,402 @@
+[
+  {
+    "speaker_id": 2196,
+    "gender": "F",
+    "num_utterances": 108,
+    "prompt_wav": "asset/en_prompts/2196.wav",
+    "prompt_text": "Hypnotists are much like those who use electricity every day of their lives, but have no idea of the nature of electricity.",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 3830,
+    "gender": "M",
+    "num_utterances": 267,
+    "prompt_wav": "asset/en_prompts/3830.wav",
+    "prompt_text": "Oliver said no, and my better judgment also said no, though I was sorely pressed with a feeling of homesickness.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 6385,
+    "gender": "F",
+    "num_utterances": 186,
+    "prompt_wav": "asset/en_prompts/6385.wav",
+    "prompt_text": "There are cases in which the dog feels that he should follow his master; others, in which he should precede him.",
+    "prompt_duration_sec": 6.92
+  },
+  {
+    "speaker_id": 8108,
+    "gender": "M",
+    "num_utterances": 174,
+    "prompt_wav": "asset/en_prompts/8108.wav",
+    "prompt_text": "His kind wife ever afterwards stood beside him and held a cup over his head to catch the poison.",
+    "prompt_duration_sec": 6.92
+  },
+  {
+    "speaker_id": 7190,
+    "gender": "M",
+    "num_utterances": 325,
+    "prompt_wav": "asset/en_prompts/7190.wav",
+    "prompt_text": "The hollow was surrounded by perpendicular walls of sand and chalk; it was a pit, in fact, which Nature had filled with vegetation.",
+    "prompt_duration_sec": 6.92
+  },
+  {
+    "speaker_id": 1098,
+    "gender": "F",
+    "num_utterances": 121,
+    "prompt_wav": "asset/en_prompts/1098.wav",
+    "prompt_text": "\"I shall always tell you,\" her aunt answered, \"whenever I see you taking what seems to me too much liberty.\"",
+    "prompt_duration_sec": 6.84
+  },
+  {
+    "speaker_id": 6000,
+    "gender": "F",
+    "num_utterances": 130,
+    "prompt_wav": "asset/en_prompts/6000.wav",
+    "prompt_text": "The next moment the door flew open and a young woman, who looked to be about twenty three or twenty four years old, burst into the room.",
+    "prompt_duration_sec": 6.84
+  },
+  {
+    "speaker_id": 1737,
+    "gender": "F",
+    "num_utterances": 52,
+    "prompt_wav": "asset/en_prompts/1737.wav",
+    "prompt_text": "Teddy stood on his head literally, and tore about the neighbourhood on Octoo, like a second Paul Revere-only his tidings were good.",
+    "prompt_duration_sec": 6.88
+  },
+  {
+    "speaker_id": 5456,
+    "gender": "M",
+    "num_utterances": 52,
+    "prompt_wav": "asset/en_prompts/5456.wav",
+    "prompt_text": "\"Hallo yourself!\" answered a squeaking female voice, which came from a woman with a petticoat over her shoulders in place of a shawl.",
+    "prompt_duration_sec": 6.72
+  },
+  {
+    "speaker_id": 40,
+    "gender": "F",
+    "num_utterances": 343,
+    "prompt_wav": "asset/en_prompts/40.wav",
+    "prompt_text": "The liberty which her imagination had dared to take with the character of his father-could he ever forgive it?",
+    "prompt_duration_sec": 6.84
+  },
+  {
+    "speaker_id": 3607,
+    "gender": "M",
+    "num_utterances": 155,
+    "prompt_wav": "asset/en_prompts/3607.wav",
+    "prompt_text": "If we secure him we shall have a favorable report by the committee, and it will be a great thing to be able to state that fact quietly where it will do good.\"",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 254,
+    "gender": "M",
+    "num_utterances": 81,
+    "prompt_wav": "asset/en_prompts/254.wav",
+    "prompt_text": "When the tree was down, his grandfather dragged it to the master's house, and there they set about decorating it.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 6454,
+    "gender": "M",
+    "num_utterances": 150,
+    "prompt_wav": "asset/en_prompts/6454.wav",
+    "prompt_text": "I made no objection to the sheriff serving the paper, though it nearly broke my heart to see Madge's face.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 1116,
+    "gender": "F",
+    "num_utterances": 236,
+    "prompt_wav": "asset/en_prompts/1116.wav",
+    "prompt_text": "Other responsibilities, other interests, may serve a similar purpose, though more easily dislodged and seldom striking so deep.",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 7302,
+    "gender": "F",
+    "num_utterances": 174,
+    "prompt_wav": "asset/en_prompts/7302.wav",
+    "prompt_text": "\"I am no comrade of these people,\" said the young man, proudly, \"you have no right to insult me thus.\"",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 1455,
+    "gender": "M",
+    "num_utterances": 30,
+    "prompt_wav": "asset/en_prompts/1455.wav",
+    "prompt_text": "\"See, come here and look,\" cried the old man. \"Grandfather Jesse's white mare has torn the black stocking she wears on her foot.\"",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 4788,
+    "gender": "M",
+    "num_utterances": 120,
+    "prompt_wav": "asset/en_prompts/4788.wav",
+    "prompt_text": "Then, glancing up at the nurse who had appeared from her father's bedroom, she asked eagerly, \"May I tell Dad an adventure we've had?\"",
+    "prompt_duration_sec": 6.84
+  },
+  {
+    "speaker_id": 4051,
+    "gender": "F",
+    "num_utterances": 173,
+    "prompt_wav": "asset/en_prompts/4051.wav",
+    "prompt_text": "\"On the contrary,\" answered Jason, \"he is very angry with me for taming the brazen bulls and sowing the dragon's teeth.",
+    "prompt_duration_sec": 6.8
+  },
+  {
+    "speaker_id": 8838,
+    "gender": "M",
+    "num_utterances": 278,
+    "prompt_wav": "asset/en_prompts/8838.wav",
+    "prompt_text": "He could not rely too much upon his advantage in age. But then there was the lameness; that must surely count for a great deal.",
+    "prompt_duration_sec": 6.92
+  },
+  {
+    "speaker_id": 2952,
+    "gender": "M",
+    "num_utterances": 209,
+    "prompt_wav": "asset/en_prompts/2952.wav",
+    "prompt_text": "Day after day, at all hours, they continued to ring the bell furiously,--caring nothing whatever for the protests of the priests.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 7226,
+    "gender": "M",
+    "num_utterances": 96,
+    "prompt_wav": "asset/en_prompts/7226.wav",
+    "prompt_text": "The ferryman, a good-natured young athlete, was landing a farm wagon and team as we pulled in upon the muddy roadway.",
+    "prompt_duration_sec": 6.72
+  },
+  {
+    "speaker_id": 1841,
+    "gender": "F",
+    "num_utterances": 260,
+    "prompt_wav": "asset/en_prompts/1841.wav",
+    "prompt_text": "The hardness of the rock is to the hardness of wood what a man's deep bass is to a woman's voice when it is low.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 4853,
+    "gender": "F",
+    "num_utterances": 20,
+    "prompt_wav": "asset/en_prompts/4853.wav",
+    "prompt_text": "\"And when you looked at Miss Cristel, and she was too busy with her brooch to notice you, was that another signal?\"",
+    "prompt_duration_sec": 6.16
+  },
+  {
+    "speaker_id": 5750,
+    "gender": "M",
+    "num_utterances": 99,
+    "prompt_wav": "asset/en_prompts/5750.wav",
+    "prompt_text": "Consequently its graduates must attend a higher preparatory school for several years before they can enter college.",
+    "prompt_duration_sec": 6.84
+  },
+  {
+    "speaker_id": 250,
+    "gender": "F",
+    "num_utterances": 195,
+    "prompt_wav": "asset/en_prompts/250.wav",
+    "prompt_text": "She never called her son by any name but john; 'love,' and 'dear,' and such like terms, were reserved for Fanny.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 6880,
+    "gender": "M",
+    "num_utterances": 80,
+    "prompt_wav": "asset/en_prompts/6880.wav",
+    "prompt_text": "We each possess the merit of sincerity; I desire also the merit of prudence.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 3112,
+    "gender": "F",
+    "num_utterances": 67,
+    "prompt_wav": "asset/en_prompts/3112.wav",
+    "prompt_text": "Additions of any other sort there have been none; the few footnotes are my father's own additions or corrections.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 2391,
+    "gender": "F",
+    "num_utterances": 85,
+    "prompt_wav": "asset/en_prompts/2391.wav",
+    "prompt_text": "Many country towns had a monthly ball throughout the winter, in some of which the same apartment served for dancing and tea room.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 7059,
+    "gender": "F",
+    "num_utterances": 171,
+    "prompt_wav": "asset/en_prompts/7059.wav",
+    "prompt_text": "But for a description of California, ask any traveller or study the background of almost any photoplay.",
+    "prompt_duration_sec": 6.72
+  },
+  {
+    "speaker_id": 6818,
+    "gender": "F",
+    "num_utterances": 147,
+    "prompt_wav": "asset/en_prompts/6818.wav",
+    "prompt_text": "When the last guest had departed Beth got her cousins and Kenneth together and told them of her discovery of the spy.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 4830,
+    "gender": "M",
+    "num_utterances": 95,
+    "prompt_wav": "asset/en_prompts/4830.wav",
+    "prompt_text": "He looked very unhappy, and I thought it a pity that they didn't invent a big refrigerator for him.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 8014,
+    "gender": "F",
+    "num_utterances": 57,
+    "prompt_wav": "asset/en_prompts/8014.wav",
+    "prompt_text": "This book is the last of a series of three, of which the second is abridged from the first, and the third from both.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 8629,
+    "gender": "M",
+    "num_utterances": 89,
+    "prompt_wav": "asset/en_prompts/8629.wav",
+    "prompt_text": "\"It is a sacred story to me, and if you must know it, let it be from her own words in the letters she left behind her.",
+    "prompt_duration_sec": 6.88
+  },
+  {
+    "speaker_id": 2843,
+    "gender": "M",
+    "num_utterances": 117,
+    "prompt_wav": "asset/en_prompts/2843.wav",
+    "prompt_text": "\"Shall we try it?\" No sooner was the proposal submitted than it was accepted unanimously and with acclamation.",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 7178,
+    "gender": "F",
+    "num_utterances": 290,
+    "prompt_wav": "asset/en_prompts/7178.wav",
+    "prompt_text": "The lost child was found. There was a Lord Clancharlie; David Dirry Moir was nobody.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 5390,
+    "gender": "M",
+    "num_utterances": 40,
+    "prompt_wav": "asset/en_prompts/5390.wav",
+    "prompt_text": "'Ah, my countrymen,' he cried, 'we did nothing without God in the past, but now you are fighting against Him.",
+    "prompt_duration_sec": 6.84
+  },
+  {
+    "speaker_id": 4859,
+    "gender": "M",
+    "num_utterances": 68,
+    "prompt_wav": "asset/en_prompts/4859.wav",
+    "prompt_text": "In autumn he gave himself up to hunting with the same business like seriousness-leaving home for a month, or even two, with his hunt.",
+    "prompt_duration_sec": 6.64
+  },
+  {
+    "speaker_id": 2007,
+    "gender": "F",
+    "num_utterances": 52,
+    "prompt_wav": "asset/en_prompts/2007.wav",
+    "prompt_text": "When these things would fall upon Drouet's ears, he would straighten himself a little more stiffly and eat with solid comfort.",
+    "prompt_duration_sec": 6.44
+  },
+  {
+    "speaker_id": 1963,
+    "gender": "F",
+    "num_utterances": 117,
+    "prompt_wav": "asset/en_prompts/1963.wav",
+    "prompt_text": "What a look of yearning love it was that the mild grey eyes turned on the strong dark eyed man!",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 2518,
+    "gender": "M",
+    "num_utterances": 47,
+    "prompt_wav": "asset/en_prompts/2518.wav",
+    "prompt_text": "'Tush!' he cried; 'it is thy heart that fails thee, and 'tis too late now to change counsel.",
+    "prompt_duration_sec": 6.68
+  },
+  {
+    "speaker_id": 460,
+    "gender": "M",
+    "num_utterances": 233,
+    "prompt_wav": "asset/en_prompts/460.wav",
+    "prompt_text": "Even now people have to be very careful in circulating them, and the books should never be put into the hands of persons not in robust health.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 6064,
+    "gender": "F",
+    "num_utterances": 292,
+    "prompt_wav": "asset/en_prompts/6064.wav",
+    "prompt_text": "\"Oh,\" said one girl, and \"Ah,\" said another; and \"How silly!\" they all cried together.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 1263,
+    "gender": "F",
+    "num_utterances": 221,
+    "prompt_wav": "asset/en_prompts/1263.wav",
+    "prompt_text": "\"Have we not the water cushions placed between the partition breaks, whose elasticity will sufficiently protect us?\"",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 458,
+    "gender": "M",
+    "num_utterances": 22,
+    "prompt_wav": "asset/en_prompts/458.wav",
+    "prompt_text": "She went straight to the church, stole to the pot of fat, began to lick at it, and licked the top of the fat off.",
+    "prompt_duration_sec": 6.44
+  },
+  {
+    "speaker_id": 7511,
+    "gender": "F",
+    "num_utterances": 197,
+    "prompt_wav": "asset/en_prompts/7511.wav",
+    "prompt_text": "They had seen a big bunch of elk headed by a splendid bull, but got no shot, and the elk went out of the pass.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 403,
+    "gender": "F",
+    "num_utterances": 42,
+    "prompt_wav": "asset/en_prompts/403.wav",
+    "prompt_text": "Gub Gub was a bit scared, walking on such a narrow bridge at that dizzy height above the river.",
+    "prompt_duration_sec": 5.92
+  },
+  {
+    "speaker_id": 27,
+    "gender": "M",
+    "num_utterances": 83,
+    "prompt_wav": "asset/en_prompts/27.wav",
+    "prompt_text": "It seemed probable that he would consent to form a close alliance with the United Provinces and the House of Austria.",
+    "prompt_duration_sec": 6.96
+  },
+  {
+    "speaker_id": 7264,
+    "gender": "M",
+    "num_utterances": 76,
+    "prompt_wav": "asset/en_prompts/7264.wav",
+    "prompt_text": "The current simulacrum of criticism apparently attacking some portion of the regime, never deals with matters vital to its prestige.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 4406,
+    "gender": "M",
+    "num_utterances": 191,
+    "prompt_wav": "asset/en_prompts/4406.wav",
+    "prompt_text": "It was made of parched wheat, beaten, and fried in bear's grease, but I thought I never tasted pleasanter meat in my life.",
+    "prompt_duration_sec": 7.0
+  },
+  {
+    "speaker_id": 8324,
+    "gender": "F",
+    "num_utterances": 215,
+    "prompt_wav": "asset/en_prompts/8324.wav",
+    "prompt_text": "\"I have heard some queer things about the Eels myself,\" said the Stickleback, \"but I have never felt much afraid of them.",
+    "prompt_duration_sec": 6.96
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ex01_default_00003",
+    "speaker": "ex01",
+    "style": "default",
+    "style_req": "default",
+    "duration_sec": 4.78,
+    "sample_rate": 16000,
+    "text": "Monday, there's gonna be haze, but *Tuesday*, look for thunderstorms.",
+    "wav": "asset/expresso_whisper/ex01_default_00003.wav"
+  },
+  {
+    "id": "ex01_default_00004",
+    "speaker": "ex01",
+    "style": "default",
+    "style_req": "default",
+    "duration_sec": 6.51,
+    "sample_rate": 16000,
+    "text": "Tomorrow in Victorville, it'll be mostly sunny with temperatures between forty six and *fifty* six.",
+    "wav": "asset/expresso_whisper/ex01_default_00004.wav"
+  },
+  {
+    "id": "ex01_default_00009",
+    "speaker": "ex01",
+    "style": "default",
+    "style_req": "default",
+    "duration_sec": 6.84,
+    "sample_rate": 16000,
+    "text": "Knock! Knock! Who's there? Lettuce. Lettuce who? Let us in, we are cold out here!",
+    "wav": "asset/expresso_whisper/ex01_default_00009.wav"
+  },
+  {
+    "id": "ex01_whisper_00003",
+    "speaker": "ex01",
+    "style": "whisper",
+    "style_req": "whisper",
+    "duration_sec": 6.97,
+    "sample_rate": 16000,
+    "text": "Monday, there's gonna be haze, but Tuesday, look for thunderstorms.",
+    "wav": "asset/expresso_whisper/ex01_whisper_00003.wav"
+  },
+  {
+    "id": "ex01_whisper_00010",
+    "speaker": "ex01",
+    "style": "whisper",
+    "style_req": "whisper",
+    "duration_sec": 6.54,
+    "sample_rate": 16000,
+    "text": "I don't know. My mom said I was, but my dad told me to just blow her off.",
+    "wav": "asset/expresso_whisper/ex01_whisper_00010.wav"
+  },
+  {
+    "id": "ex01_whisper_00012",
+    "speaker": "ex01",
+    "style": "whisper",
+    "style_req": "whisper",
+    "duration_sec": 4.12,
+    "sample_rate": 16000,
+    "text": "Search Instagram for bulldog puppies.",
+    "wav": "asset/expresso_whisper/ex01_whisper_00012.wav"
+  }
+]
